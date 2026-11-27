@@ -17,6 +17,7 @@ i will update this repo everytime vortex updates have fun
 
  vortex studio soon 
 
+Update: i entirely forgot this repo, i wont update it anymore, at that time i was doing skid stuff because i was bored, I want to Clarify that this is a decomp not a real leak, I have other stuff to do and probably wont update this repository, I have a newer version of the decomp that has 87% of a very old client, That came out months ago, And i decided to not Share it this time, I will probably do other stuff about vortex soon, - Azixio
 
 
 
