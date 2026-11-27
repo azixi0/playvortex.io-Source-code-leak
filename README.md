@@ -4,6 +4,10 @@
 
 [PlayVortex.io](https://playvortex.io) is an online gaming platform created to compete with other platforms such as [Roblox](https://roblox.com).
 
+**Update: i entirely forgot this repo, i wont update it anymore, at that time i was doing skid stuff because i was bored, I want to Clarify that this is a decomp not a real leak, I have other stuff to do and probably wont update this repository, I have a newer version of the decomp that has 87% of a very old client, That came out months ago, And i decided to not Share it this time, I will probably do other stuff about vortex soon, - Azixio**
+
+
+
 Hi, I'm **Azixio**, and today I'm leaking a part of Vortex's client and engine source code.
 
 If Vortex doesn't want to release the Linux port, then I'll do it myself.
@@ -17,7 +21,6 @@ i will update this repo everytime vortex updates have fun
 
  vortex studio soon 
 
-Update: i entirely forgot this repo, i wont update it anymore, at that time i was doing skid stuff because i was bored, I want to Clarify that this is a decomp not a real leak, I have other stuff to do and probably wont update this repository, I have a newer version of the decomp that has 87% of a very old client, That came out months ago, And i decided to not Share it this time, I will probably do other stuff about vortex soon, - Azixio
 
 
 
@@ -27,6 +30,3 @@ Update: i entirely forgot this repo, i wont update it anymore, at that time i wa
 
 backup incase it gets dmca: https://codeberg.org/azixio/playvortex.io-Source-code-leak
 
-
-
-note: i just realised that it is not the full code i will try to complete this repo more and more
